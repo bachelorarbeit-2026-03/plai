@@ -1,0 +1,115 @@
+{
+  "createdAt": "2026-01-21T14:36:11.507Z",
+  "gameId": "2026_01_21_000126",
+  "detectionResults": {
+    "player": [
+      {
+        "x1": 91,
+        "y1": 99,
+        "x2": 336,
+        "y2": 344,
+        "width": 245,
+        "height": 245,
+        "center_x": 213,
+        "center_y": 221,
+        "area": 57883.5,
+        "corners": 4,
+        "aspectRatio": 1,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "enemy": [
+      {
+        "x1": 93,
+        "y1": 368,
+        "x2": 338,
+        "y2": 608,
+        "width": 245,
+        "height": 240,
+        "center_x": 215,
+        "center_y": 488,
+        "area": 57500,
+        "corners": 4,
+        "aspectRatio": 1.0208333333333333,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "platform1": [
+      {
+        "x1": 93,
+        "y1": 632,
+        "x2": 494,
+        "y2": 752,
+        "width": 401,
+        "height": 120,
+        "center_x": 293,
+        "center_y": 692,
+        "area": 45070.5,
+        "corners": 4,
+        "aspectRatio": 3.341666666666667,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "platform2": [
+      {
+        "x1": 92,
+        "y1": 772,
+        "x2": 631,
+        "y2": 897,
+        "width": 539,
+        "height": 125,
+        "center_x": 361,
+        "center_y": 834,
+        "area": 61980,
+        "corners": 4,
+        "aspectRatio": 4.312,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "collectable": [
+      {
+        "x1": 512,
+        "y1": 629,
+        "x2": 631,
+        "y2": 746,
+        "width": 119,
+        "height": 117,
+        "center_x": 571,
+        "center_y": 687,
+        "area": 13289.5,
+        "corners": 4,
+        "aspectRatio": 1.017094017094017,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "background": [
+      {
+        "x1": 354,
+        "y1": 104,
+        "x2": 628,
+        "y2": 604,
+        "width": 274,
+        "height": 500,
+        "center_x": 491,
+        "center_y": 354,
+        "area": 134076,
+        "corners": 4,
+        "aspectRatio": 0.548,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ]
+  },
+  "gameName": "Forest Fiesta"
+}

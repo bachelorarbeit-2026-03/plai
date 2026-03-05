@@ -1,0 +1,35 @@
+[gd_scene load_steps=5 format=3 uid="uid://cvmxqur18kswh"]
+
+[ext_resource type="Script" uid="uid://dsfj50h7fswb5" path="res://scripts/player/player_controller.gd" id="1_d4y06"]
+[ext_resource type="Texture2D" uid="uid://dtd7oqv8v5swx" path="res://assets/default_assets/player.png" id="2_6agyq"]
+[ext_resource type="Script" uid="uid://bebdxmvft453x" path="res://scripts/player/footstep_particles.gd" id="3_footstep"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_player"]
+size = Vector2(60, 60)
+
+[node name="CharacterBody2D" type="CharacterBody2D" node_paths=PackedStringArray("sprite", "collision_shape") groups=["player"]]
+script = ExtResource("1_d4y06")
+sprite = NodePath("Sprite2D")
+collision_shape = NodePath("CollisionShape2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1.505, 1.505)
+texture = ExtResource("2_6agyq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_player")
+
+[node name="FootstepParticles" type="CPUParticles2D" parent="." node_paths=PackedStringArray("player", "sample_raycast")]
+position = Vector2(0, 31)
+amount = 16
+emission_shape = 3
+emission_rect_extents = Vector2(15, 1)
+direction = Vector2(-1, -1)
+spread = 30.0
+angular_velocity_max = 580.5
+script = ExtResource("3_footstep")
+player = NodePath("..")
+sample_raycast = NodePath("RayCast2D")
+
+[node name="RayCast2D" type="RayCast2D" parent="FootstepParticles"]
+target_position = Vector2(0, 30)

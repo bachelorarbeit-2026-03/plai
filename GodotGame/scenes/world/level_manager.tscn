@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://0a4idc4tcqwu"]
+
+[ext_resource type="Script" uid="uid://vg1jfbebwv54" path="res://scripts/world/level_manager.gd" id="1_06fa7"]
+
+[node name="LevelManager" type="Node2D"]
+scale = Vector2(1.1051321, 1.0600772)
+script = ExtResource("1_06fa7")
+spawn_distance = null
+cleanup_distance = null
+min_platform_gap = null
+max_platform_gap = null
+min_height_diff = null
+max_height_diff = null
+min_platform_width = null
+max_platform_width = null
+platform_height = null

@@ -1,0 +1,116 @@
+{
+  "createdAt": "2026-01-06T17:41:43.163Z",
+  "gameId": "2026_01_06_000089",
+  "detectionResults": {
+    "player": [
+      {
+        "x1": 132,
+        "y1": 110,
+        "x2": 375,
+        "y2": 346,
+        "width": 243,
+        "height": 236,
+        "center_x": 254,
+        "center_y": 228,
+        "area": 57348,
+        "corners": 4,
+        "aspectRatio": 1.0296610169491525,
+        "synthetic": true,
+        "inferredFrom": "enemy",
+        "scaleX": 0.8197278911564626,
+        "scaleY": 0.7697262479871175
+      }
+    ],
+    "enemy": [
+      {
+        "x1": 386,
+        "y1": 111,
+        "x2": 627,
+        "y2": 350,
+        "width": 241,
+        "height": 239,
+        "center_x": 506,
+        "center_y": 230,
+        "area": 55669.5,
+        "corners": 4,
+        "aspectRatio": 1.00836820083682,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "platform1": [
+      {
+        "x1": 103,
+        "y1": 376,
+        "x2": 507,
+        "y2": 600,
+        "width": 404,
+        "height": 224,
+        "center_x": 305,
+        "center_y": 488,
+        "area": 54535.5,
+        "corners": 6,
+        "aspectRatio": 1.8035714285714286,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "platform2": [
+      {
+        "x1": 136,
+        "y1": 515,
+        "x2": 630,
+        "y2": 635,
+        "width": 494,
+        "height": 120,
+        "center_x": 383,
+        "center_y": 575,
+        "area": 53506,
+        "corners": 4,
+        "aspectRatio": 4.116666666666666,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "collectable": [
+      {
+        "x1": 510,
+        "y1": 375,
+        "x2": 625,
+        "y2": 490,
+        "width": 115,
+        "height": 115,
+        "center_x": 567,
+        "center_y": 432,
+        "area": 12590,
+        "corners": 4,
+        "aspectRatio": 1,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "background": [
+      {
+        "x1": 640,
+        "y1": 108,
+        "x2": 906,
+        "y2": 594,
+        "width": 266,
+        "height": 486,
+        "center_x": 773,
+        "center_y": 351,
+        "area": 127001,
+        "corners": 4,
+        "aspectRatio": 0.5473251028806584,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ]
+  },
+  "gameName": "Protein Powerup"
+}

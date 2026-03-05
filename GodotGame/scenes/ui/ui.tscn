@@ -1,0 +1,276 @@
+[gd_scene load_steps=18 format=3 uid="uid://d2ebnmajnd0x0"]
+
+[ext_resource type="Script" uid="uid://bm3aulgix2jum" path="res://scripts/ui/ui_hud.gd" id="1_yev5y"]
+[ext_resource type="Shader" uid="uid://djx2ff5cdm306" path="res://shader/blur_shader.gdshader" id="2_gdt2y"]
+[ext_resource type="LabelSettings" uid="uid://bxrdq6qtnbf5j" path="res://assets/fonts/text_label_setting.tres" id="2_jcn1r"]
+[ext_resource type="Shader" uid="uid://di34eblsxsb4j" path="res://shader/vignette.gdshader" id="2_wm3ai"]
+[ext_resource type="Texture2D" uid="uid://dtd7oqv8v5swx" path="res://assets/default_assets/player.png" id="3_0dwhk"]
+[ext_resource type="Texture2D" uid="uid://bpl61gpts002v" path="res://assets/default_assets/coin.png" id="3_wm3ai"]
+[ext_resource type="Texture2D" uid="uid://5htcm2gfecrt" path="res://assets/ui/tap_sprite.png" id="5_pfayw"]
+[ext_resource type="FontFile" uid="uid://b6md45tryn28e" path="res://assets/fonts/Exo2-Bold.ttf" id="8_jcn1r"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8dubc"]
+shader = ExtResource("2_wm3ai")
+shader_parameter/radius = 0.7130000338675
+shader_parameter/softness = 0.38800001843
+shader_parameter/intensity = 0.33600001596
+shader_parameter/contrast = 2.2
+shader_parameter/vignette_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Gradient" id="Gradient_0dwhk"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0, 0.37413794, 1)
+colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0.23137255, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_pfayw"]
+gradient = SubResource("Gradient_0dwhk")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ya4ey"]
+shader = ExtResource("2_gdt2y")
+shader_parameter/blur_amount = 2.2110001050225
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7vp6q"]
+atlas = ExtResource("5_pfayw")
+region = Rect2(0, 0, 300, 300)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jcn1r"]
+atlas = ExtResource("5_pfayw")
+region = Rect2(300, 0, 300, 300)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_uegxj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7vp6q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jcn1r")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_pfayw"]
+font = ExtResource("8_jcn1r")
+font_size = 140
+font_color = Color(1, 0, 0, 1)
+outline_size = 20
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_eb6dy"]
+font_size = 36
+font_color = Color(0.7046392, 0.7046392, 0.70463914, 1)
+
+[node name="UI" type="CanvasLayer" node_paths=PackedStringArray("score_label", "coins_label", "coin_icon", "game_over_panel", "final_score_label", "final_coins_label", "final_coin_icon", "high_score_label", "tap_hint_node", "tap_sprite_sheet", "jumps_icon_01", "jumps_icon_02")]
+process_mode = 3
+script = ExtResource("1_yev5y")
+score_label = NodePath("ScorePanel/ScoreLabel")
+coins_label = NodePath("ScorePanel/Coins/CoinsLabel")
+coin_icon = NodePath("ScorePanel/Coins/CoinIcon")
+game_over_panel = NodePath("GameOverPanel")
+final_score_label = NodePath("GameOverPanel/VBoxContainer/FinalScoreLabel")
+final_coins_label = NodePath("GameOverPanel/VBoxContainer/HBoxContainer/FinalCoinsLabel")
+final_coin_icon = NodePath("GameOverPanel/VBoxContainer/HBoxContainer/CoinIcon")
+high_score_label = NodePath("GameOverPanel/VBoxContainer/HighScoreLabel")
+tap_hint_node = NodePath("TapHint")
+tap_sprite_sheet = NodePath("GameOverPanel/TapSpriteSheet")
+jumps_icon_01 = NodePath("ScorePanel/JumpsLeft/JumpsIcon01")
+jumps_icon_02 = NodePath("ScorePanel/JumpsLeft/JumpsIcon02")
+
+[node name="VignetteShader" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_8dubc")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ScorePanel" type="VBoxContainer" parent="."]
+offset_left = 25.0
+offset_top = 25.0
+offset_right = 300.0
+offset_bottom = 164.0
+theme_override_constants/separation = 12
+
+[node name="ScoreLabel" type="Label" parent="ScorePanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 47
+text = "0"
+label_settings = ExtResource("2_jcn1r")
+
+[node name="Coins" type="HBoxContainer" parent="ScorePanel"]
+layout_mode = 2
+
+[node name="CoinIcon" type="TextureRect" parent="ScorePanel/Coins"]
+custom_minimum_size = Vector2(60, 70)
+layout_mode = 2
+texture = ExtResource("3_wm3ai")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CoinsLabel" type="Label" parent="ScorePanel/Coins"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 47
+text = " x 0"
+label_settings = ExtResource("2_jcn1r")
+
+[node name="JumpsLeft" type="HBoxContainer" parent="ScorePanel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="JumpsIcon01" type="TextureRect" parent="ScorePanel/JumpsLeft"]
+custom_minimum_size = Vector2(60, 70)
+layout_mode = 2
+texture = ExtResource("3_0dwhk")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="JumpsIcon02" type="TextureRect" parent="ScorePanel/JumpsLeft"]
+custom_minimum_size = Vector2(60, 70)
+layout_mode = 2
+texture = ExtResource("3_0dwhk")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TapHint" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 547.0
+offset_top = 1787.0001
+offset_right = 587.0
+offset_bottom = 1827.0001
+
+[node name="Bordergradient" type="Sprite2D" parent="TapHint"]
+visible = false
+position = Vector2(-10.000029, 59.999825)
+rotation = 1.5707964
+scale = Vector2(0.78503424, 1143.9323)
+texture = SubResource("GradientTexture1D_pfayw")
+
+[node name="TapHint" type="Label" parent="TapHint"]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -227.0
+offset_top = -7.000122
+offset_right = 173.0
+offset_bottom = 42.999878
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.8, 0.8, 0.8, 1)
+theme_override_font_sizes/font_size = 32
+text = "Tap to jump!"
+horizontal_alignment = 1
+
+[node name="GameOverPanel" type="Control" parent="."]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BlurShader" type="ColorRect" parent="GameOverPanel"]
+material = SubResource("ShaderMaterial_ya4ey")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0.5294118)
+
+[node name="Overlay" type="ColorRect" parent="GameOverPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.34901962)
+
+[node name="TapSpriteSheet" type="AnimatedSprite2D" parent="GameOverPanel"]
+position = Vector2(573, 1518)
+scale = Vector2(0.6333333, 0.6333333)
+sprite_frames = SubResource("SpriteFrames_uegxj")
+autoplay = "default"
+frame_progress = 0.8817361
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GameOverPanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -150.0
+offset_right = 200.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="GameOverLabel" type="Label" parent="GameOverPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 98
+text = "Game Over!"
+label_settings = SubResource("LabelSettings_pfayw")
+horizontal_alignment = 1
+
+[node name="HighScoreLabel" type="Label" parent="GameOverPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8, 0, 1)
+theme_override_font_sizes/font_size = 56
+text = "High Score: 0"
+label_settings = ExtResource("2_jcn1r")
+horizontal_alignment = 1
+
+[node name="FinalScoreLabel" type="Label" parent="GameOverPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 56
+text = "Score: 0"
+label_settings = ExtResource("2_jcn1r")
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GameOverPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="CoinIcon" type="TextureRect" parent="GameOverPanel/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(60, 70)
+layout_mode = 2
+texture = ExtResource("3_wm3ai")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FinalCoinsLabel" type="Label" parent="GameOverPanel/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 56
+text = "x 0"
+label_settings = ExtResource("2_jcn1r")
+horizontal_alignment = 1
+
+[node name="RestartHint" type="Label" parent="GameOverPanel/VBoxContainer"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8, 0.8, 0.8, 1)
+theme_override_font_sizes/font_size = 30
+text = "Tap to play again"
+label_settings = SubResource("LabelSettings_eb6dy")
+horizontal_alignment = 1

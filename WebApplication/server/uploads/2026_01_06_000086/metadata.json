@@ -1,0 +1,117 @@
+{
+  "createdAt": "2026-01-06T17:02:39.839Z",
+  "gameId": "2026_01_06_000086",
+  "detectionResults": {
+    "player": [
+      {
+        "x1": 68,
+        "y1": 78,
+        "x2": 334,
+        "y2": 328,
+        "width": 266,
+        "height": 250,
+        "center_x": 201,
+        "center_y": 203,
+        "area": 63332.5,
+        "corners": 4,
+        "aspectRatio": 1.064,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "enemy": [
+      {
+        "x1": 345,
+        "y1": 85,
+        "x2": 605,
+        "y2": 335,
+        "width": 260,
+        "height": 250,
+        "center_x": 475,
+        "center_y": 210,
+        "area": 62847,
+        "corners": 4,
+        "aspectRatio": 1.04,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "platform1": [
+      {
+        "x1": 68,
+        "y1": 363,
+        "x2": 459,
+        "y2": 484,
+        "width": 391,
+        "height": 121,
+        "center_x": 264,
+        "center_y": 424,
+        "area": 47311,
+        "corners": 4,
+        "aspectRatio": 3.231404958677686,
+        "synthetic": true,
+        "inferredFrom": "player",
+        "scaleX": 0.8986486486486487,
+        "scaleY": 0.8149959250203749
+      }
+    ],
+    "platform2": [
+      {
+        "x1": 69,
+        "y1": 516,
+        "x2": 612,
+        "y2": 635,
+        "width": 543,
+        "height": 119,
+        "center_x": 341,
+        "center_y": 576,
+        "area": 64617,
+        "corners": 4,
+        "aspectRatio": 4.563025210084033,
+        "synthetic": true,
+        "inferredFrom": "platform1",
+        "scaleX": 0.8988505747126436,
+        "scaleY": 0.8148148148148148
+      }
+    ],
+    "collectable": [
+      {
+        "x1": 476,
+        "y1": 363,
+        "x2": 598,
+        "y2": 481,
+        "width": 122,
+        "height": 118,
+        "center_x": 537,
+        "center_y": 422,
+        "area": 13908.5,
+        "corners": 4,
+        "aspectRatio": 1.0338983050847457,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "background": [
+      {
+        "x1": 614,
+        "y1": 90,
+        "x2": 902,
+        "y2": 593,
+        "width": 288,
+        "height": 503,
+        "center_x": 758,
+        "center_y": 341,
+        "area": 139355.5,
+        "corners": 4,
+        "aspectRatio": 0.5725646123260437,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ]
+  },
+  "gameName": "King's Quest for Gems"
+}

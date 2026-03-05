@@ -1,0 +1,148 @@
+{
+  "header": {
+    "language": "Sprache",
+    "downloadTemplate": "Template herunterladen",
+    "browseGames": "Spiele durchsuchen",
+    "menu": "Menü"
+  },
+  "common": {
+    "loading": "Laden...",
+    "processing": "Wird verarbeitet...",
+    "error": "ERROR:",
+    "retry": "Erneut versuchen",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "submit": "Absenden",
+    "dismiss": "Schließen",
+    "continue": "Weiter",
+    "unknown": "Unbekannt",
+    "waiting": "Warten..."
+  },
+  "home": {
+    "hero": {
+      "title": "Spiele deine Zeichnungen mit AI!",
+      "subtitle": "In nur 3 Schritten:",
+      "step1": "1. ZEICHNEN",
+      "step2": "2. FOTOGRAFIEREN",
+      "step3": "3. SPIELEN",
+      "templateLink": "Klicke hier für das Template..."
+    },
+    "actions": {
+      "capture": "Fotografiere jetzt deine Zeichung!"
+    },
+    "inspiration": {
+      "title": "Schau was andere gemacht haben!",
+      "browseAll": "Alle Spiele ansehen",
+      "exampleGame": "Beispielspiel"
+    },
+    "tutorial": {
+      "title": "Tipps!",
+      "tip1": "Lass den Spieler nach RECHTS schauen",
+      "tip2": "Zeichne INNERHALB der Rechtecke"
+    }
+  },
+  "capture": {
+    "uploadFromFiles": "Aus Dateien hochladen",
+    "capturePhoto": "Foto aufnehmen",
+    "tapToCapture": "TIPPEN ZUM AUFNEHMEN"
+  },
+  "gamesList": {
+    "title": "Alle Spiele",
+    "subtitle": "Durchsuche und spiele alle generierten Spiele",
+    "showingGames": "Zeige {{shown}} von {{total}} Spielen",
+    "search": {
+      "placeholder": "ID suchen..."
+    },
+    "sort": {
+      "newest": "Neueste zuerst",
+      "oldest": "Älteste zuerst"
+    },
+    "empty": {
+      "noGames": "Keine Spiele gefunden",
+      "clearSearch": "Suche löschen",
+      "createFirst": "Erstelle dein erstes Spiel"
+    },
+    "card": {
+      "gameAlt": "Spiel {{id}}",
+      "copyLink": "Link kopieren",
+      "share": "Teilen",
+      "copied": "Kopiert!"
+    },
+    "detail": {
+      "play": "Spiel starten!",
+      "originalImage": "Originalzeichnung",
+      "generatedWallpaper": "AI-generiertes Wallpaper",
+      "originalAlt": "Original hochgeladene Zeichnung",
+      "wallpaperAlt": "AI-generiertes Spiel-Wallpaper"
+    }
+  },
+  "gamePage": {
+    "iframeTitle": "Godot Spiel",
+    "plaiId": "PLAI-ID"
+  },
+  "accessCode": {
+    "enter": "",
+    "title": "Zugangscode",
+    "placeholder": "XXXX",
+    "instruction": "Gib den 4-stelligen Code ein, den du erhalten hast",
+    "validating": "Überprüfen..."
+  },
+  "templateDetector": {
+    "template": "Template",
+    "detection": "Erkennung",
+    "loadingOpenCV": "Lade OpenCV.js...",
+    "detecting": "Erkennen...",
+    "detectedDrawings": "Erkannte Zeichnungen",
+    "instruction": "Prüfe ob du mit dem Foto zufrieden bist. Dann generiere dein Spiel!",
+    "enhanceButton": "Mit AI erstellen!",
+    "testLoading": "Ladebildschirm testen"
+  },
+  "loadingScreen": {
+    "ready": "Fertig!",
+    "moment": "Einen Moment!",
+    "gameStarting": "Dein Spiel wird gleich gestartet",
+    "generating": "Dein Spiel wird jetzt generiert...",
+    "generatedAsset": "Generiertes Asset",
+    "aiFacts": [
+      "Diese Fakten wurden von einer AI generiert...",
+      "AI steht für Artificial Intelligence. (Deutsch: Künstliche Intelligenz.)",
+      "AI 'lernt' anhand Millionen von Bildern, wie man neue Bilder erstellt.",
+      "Deine Zeichnungen werden mithilfe AI in ein Spiel umgewandelt!",
+      "Es gibt AI für verschiedene Zwecke: Text, Bilder, Videos, ...",
+      "AI kann Fehler machen... wie ein Mensch.",
+      "Neuronale Netze sind von unserem Gehirn inspiriert!",
+      "Die AI verbessert deine Zeichnungen mit speziellen Bildverarbeitungsalgorithmen.",
+      "Machine Learning bedeutet: Der Computer lernt aus Beispielen.",
+      "Die AI kann verschiedene Spielelemente aus deiner Zeichnung erkennen.",
+      "Bildgenerierungs-AI wurde mit Millionen von Spielgrafiken trainiert.",
+      "Die AI versteht Farben, Formen und deren Bedeutung im Spielkontext.",
+      "Deep Learning nutzt viele Schichten, um komplexe Muster zu erkennen.",
+      "Deine Zeichnung wird in Sekunden zu hochwertigen Spiel-Assets!",
+      "Die AI kann Hintergründe von Vordergrundobjekten unterscheiden.",
+      "Generative AI erschafft neue Inhalte basierend auf gelernten Mustern.",
+      "Die AI optimiert Pixel für Pixel, um das beste Ergebnis zu erzielen.",
+      "Computer Vision ermöglicht es der AI, Bilder zu 'sehen' und zu verstehen.",
+      "Die AI wendet Stilübertragung an, um deine Zeichnung zu veredeln.",
+      "Training einer AI kann Tage oder Wochen dauern - aber die Nutzung ist blitzschnell!",
+      "Die AI erkennt automatisch, welche Teile deiner Zeichnung wichtig sind.",
+      "Bilderkennungs-AI kann Objekte, Personen und Szenen unterscheiden.",
+      "Die AI nutzt mathematische Modelle, um realistische Texturen zu erzeugen.",
+      "Diffusionsmodelle erstellen Bilder Schritt für Schritt aus Rauschen.",
+      "Die AI kann verschiedene Kunststile nachahmen und kombinieren.",
+      "Jedes generierte Bild ist einzigartig - auch bei gleichen Eingaben!",
+      "Die AI verbessert die Auflösung und Details deiner ursprünglichen Zeichnung.",
+      "Bildverarbeitung erfolgt durch Faltungsschichten in neuronalen Netzen.",
+      "Die AI balanciert Kreativität und Genauigkeit bei der Bilderzeugung.",
+      "Dein Browser kommuniziert mit leistungsstarken Servern, die die AI ausführen."
+    ]
+  },
+  "footer": {
+    "copyright": "© 2026 PLAI - AI Game Maker"
+  },
+  "development": {
+    "title": "Entwicklungswerkzeuge"
+  }
+}

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://coin123"]
+
+[ext_resource type="Script" uid="uid://cj7j15turooq5" path="res://scripts/entities/coin.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bpl61gpts002v" path="res://assets/default_assets/coin.png" id="2_i64fm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_14ges"]
+size = Vector2(10, 10)
+
+[node name="Collectable" type="Area2D" node_paths=PackedStringArray("sprite", "collision")]
+physics_interpolation_mode = 2
+script = ExtResource("1")
+sprite = NodePath("Sprite2D")
+collision = NodePath("CollisionShape2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_i64fm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_14ges")

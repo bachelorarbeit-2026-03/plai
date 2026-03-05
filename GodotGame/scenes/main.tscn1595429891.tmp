@@ -1,0 +1,66 @@
+[gd_scene load_steps=9 format=3 uid="uid://kqfj4vcy3k3x"]
+
+[ext_resource type="PackedScene" uid="uid://cvmxqur18kswh" path="res://scenes/player_controller.tscn" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://0a4idc4tcqwu" path="res://scenes/level_manager.tscn" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://dmclp0d2iin7c" path="res://scenes/platform.tscn" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://coin123" path="res://scenes/coin.tscn" id="4_coin"]
+[ext_resource type="PackedScene" uid="uid://enemy123" path="res://scenes/enemy.tscn" id="5_enemy"]
+[ext_resource type="Script" uid="uid://rts184m27ua6" path="res://scripts/camera_effects.gd" id="6_453j6"]
+[ext_resource type="PackedScene" uid="uid://d2ebnmajnd0x0" path="res://scenes/ui.tscn" id="7_o6xl0"]
+
+[sub_resource type="Environment" id="Environment_o6xl0"]
+background_mode = 3
+ssao_radius = 16.0
+sdfgi_use_occlusion = true
+glow_intensity = 0.55
+glow_bloom = 0.73
+glow_blend_mode = 1
+fog_density = 0.0
+volumetric_fog_density = 0.821
+
+[node name="Main" type="Node2D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_o6xl0")
+
+[node name="LevelManager" parent="." node_paths=PackedStringArray("player", "camera") instance=ExtResource("1_sugp2")]
+player = NodePath("../CharacterBody2D")
+platform_scene = ExtResource("3_sugp2")
+coin_scene = ExtResource("4_coin")
+enemy_scene = ExtResource("5_enemy")
+camera = NodePath("../CharacterBody2D/Camera2D")
+spawn_distance = 600.0
+cleanup_distance = 300.0
+platform_height = 20.0
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("1_0wfyh")]
+position = Vector2(43, -98)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" node_paths=PackedStringArray("player")]
+process_mode = 3
+position = Vector2(104, -14)
+zoom = Vector2(3.5, 3.5)
+limit_top = -500
+limit_bottom = 400
+limit_smoothed = true
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+drag_top_margin = 0.4
+drag_bottom_margin = 0.4
+script = ExtResource("6_453j6")
+player = NodePath("..")
+
+[node name="Background" type="ColorRect" parent="CharacterBody2D"]
+z_index = -5
+offset_left = -944.0
+offset_top = -883.0
+offset_right = 769.0
+offset_bottom = 895.0
+color = Color(0.039215688, 0.039215688, 0.039215688, 1)
+
+[node name="StartPlatform" parent="." instance=ExtResource("3_sugp2")]
+scale = Vector2(0.9319885, 0.6914334)
+
+[node name="UI" parent="." instance=ExtResource("7_o6xl0")]

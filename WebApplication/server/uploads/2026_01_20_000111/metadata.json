@@ -1,0 +1,117 @@
+{
+  "createdAt": "2026-01-20T21:02:50.619Z",
+  "gameId": "2026_01_20_000111",
+  "detectionResults": {
+    "player": [
+      {
+        "x1": 78,
+        "y1": 91,
+        "x2": 327,
+        "y2": 345,
+        "width": 249,
+        "height": 254,
+        "center_x": 202,
+        "center_y": 218,
+        "area": 60551,
+        "corners": 4,
+        "aspectRatio": 0.9803149606299213,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "enemy": [
+      {
+        "x1": 87,
+        "y1": 368,
+        "x2": 332,
+        "y2": 614,
+        "width": 245,
+        "height": 246,
+        "center_x": 209,
+        "center_y": 491,
+        "area": 58252,
+        "corners": 4,
+        "aspectRatio": 0.9959349593495935,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "platform1": [
+      {
+        "x1": 90,
+        "y1": 639,
+        "x2": 493,
+        "y2": 760,
+        "width": 403,
+        "height": 121,
+        "center_x": 291,
+        "center_y": 699,
+        "area": 46820,
+        "corners": 4,
+        "aspectRatio": 3.330578512396694,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "platform2": [
+      {
+        "x1": 90,
+        "y1": 788,
+        "x2": 629,
+        "y2": 910,
+        "width": 539,
+        "height": 122,
+        "center_x": 360,
+        "center_y": 849,
+        "area": 65758,
+        "corners": 4,
+        "aspectRatio": 4.418032786885246,
+        "synthetic": true,
+        "inferredFrom": "platform1",
+        "scaleX": 0.8796514572092129,
+        "scaleY": 0.9166666666666666
+      }
+    ],
+    "collectable": [
+      {
+        "x1": 509,
+        "y1": 638,
+        "x2": 632,
+        "y2": 758,
+        "width": 123,
+        "height": 120,
+        "center_x": 570,
+        "center_y": 698,
+        "area": 14173,
+        "corners": 4,
+        "aspectRatio": 1.025,
+        "blurLevel": "no-blur",
+        "voteCount": 1,
+        "detectedIn": "no-blur"
+      }
+    ],
+    "background": [
+      {
+        "x1": 347,
+        "y1": 91,
+        "x2": 628,
+        "y2": 627,
+        "width": 281,
+        "height": 536,
+        "center_x": 488,
+        "center_y": 359,
+        "area": 150616,
+        "corners": 4,
+        "aspectRatio": 0.5242537313432836,
+        "synthetic": true,
+        "inferredFrom": "player",
+        "scaleX": 0.8984499032993678,
+        "scaleY": 0.9169675090252708
+      }
+    ]
+  },
+  "gameName": "Froggy Feast Dash"
+}

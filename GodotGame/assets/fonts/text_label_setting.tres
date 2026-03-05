@@ -1,0 +1,9 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://bxrdq6qtnbf5j"]
+
+[ext_resource type="FontFile" uid="uid://b6md45tryn28e" path="res://assets/fonts/Exo2-Bold.ttf" id="1_augi7"]
+
+[resource]
+font = ExtResource("1_augi7")
+font_size = 65
+outline_size = 15
+outline_color = Color(0, 0, 0, 1)

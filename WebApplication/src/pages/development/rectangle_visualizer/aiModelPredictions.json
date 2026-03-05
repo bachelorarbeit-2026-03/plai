@@ -1,0 +1,114 @@
+{
+  "claude-sonnet": [
+    { "name": "Player (Green)", "x1": 27, "y1": 29, "x2": 320, "y2": 314, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 338, "y1": 29, "x2": 629, "y2": 314, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 27, "y1": 353, "x2": 461, "y2": 518, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 27, "y1": 528, "x2": 627, "y2": 688, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 485, "y1": 353, "x2": 623, "y2": 518, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 647, "y1": 29, "x2": 966, "y2": 650, "color": "#FF69B4" }
+  ],
+  "chatgpt-5": [
+    { "name": "Player (Green)", "x1": 27, "y1": 28, "x2": 321, "y2": 312, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 336, "y1": 27, "x2": 629, "y2": 316, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 26, "y1": 353, "x2": 460, "y2": 490, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 26, "y1": 527, "x2": 628, "y2": 662, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 484, "y1": 351, "x2": 625, "y2": 492, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 645, "y1": 28, "x2": 987, "y2": 622, "color": "#FF69B4" }
+  ],
+  "grok": [
+    { "name": "Player (Green)", "x1": 10, "y1": 10, "x2": 310, "y2": 310, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 330, "y1": 10, "x2": 630, "y2": 310, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 10, "y1": 330, "x2": 310, "y2": 430, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 10, "y1": 450, "x2": 630, "y2": 550, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 330, "y1": 330, "x2": 430, "y2": 430, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 450, "y1": 10, "x2": 990, "y2": 550, "color": "#FF69B4" }
+  ],
+  "gemini-flash-latest": [
+    { "name": "Player (Green)", "x1": 28, "y1": 29, "x2": 340, "y2": 351, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 356, "y1": 30, "x2": 668, "y2": 352, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 30, "y1": 388, "x2": 340, "y2": 520, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 30, "y1": 556, "x2": 340, "y2": 685, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 356, "y1": 388, "x2": 508, "y2": 520, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 685, "y1": 30, "x2": 975, "y2": 684, "color": "#FF69B4" }
+  ],
+  "gemini-pro": [
+    { "name": "Player (Green)", "x1": 23, "y1": 19, "x2": 345, "y2": 295, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 365, "y1": 19, "x2": 683, "y2": 300, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 23, "y1": 362, "x2": 480, "y2": 497, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 23, "y1": 546, "x2": 480, "y2": 681, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 499, "y1": 399, "x2": 603, "y2": 504, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 619, "y1": 19, "x2": 978, "y2": 681, "color": "#FF69B4" }
+  ],
+  "gemini-flash": [
+    { "name": "Player (Green)", "x1": 46, "y1": 32, "x2": 287, "y2": 269, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 341, "y1": 33, "x2": 568, "y2": 266, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 45, "y1": 307, "x2": 497, "y2": 439, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 47, "y1": 470, "x2": 497, "y2": 638, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 555, "y1": 350, "x2": 672, "y2": 458, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 637, "y1": 30, "x2": 966, "y2": 639, "color": "#FF69B4" }
+  ],
+  "2-gemini-flash": [
+    { "name": "Player (Green)", "x1": 35, "y1": 30, "x2": 300, "y2": 310, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 320, "y1": 30, "x2": 580, "y2": 310, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 35, "y1": 350, "x2": 440, "y2": 460, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 35, "y1": 490, "x2": 440, "y2": 610, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 460, "y1": 360, "x2": 580, "y2": 460, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 600, "y1": 30, "x2": 980, "y2": 680, "color": "#FF69B4" }
+  ],
+  "2-gemini-2.5-pro": [
+    { "name": "Player (Green)", "x1": 21, "y1": 21, "x2": 332, "y2": 331, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 349, "y1": 21, "x2": 627, "y2": 331, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 21, "y1": 380, "x2": 483, "y2": 512, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 21, "y1": 561, "x2": 483, "y2": 681, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 501, "y1": 450, "x2": 601, "y2": 550, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 649, "y1": 21, "x2": 981, "y2": 681, "color": "#FF69B4" }
+  ],
+  "2-gemini-flash-image": [
+    { "name": "Player (Green)", "x1": 23, "y1": 15, "x2": 269, "y2": 298, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 308, "y1": 15, "x2": 555, "y2": 298, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 24, "y1": 344, "x2": 512, "y2": 454, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 24, "y1": 490, "x2": 512, "y2": 626, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 546, "y1": 344, "x2": 662, "y2": 454, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 707, "y1": 15, "x2": 978, "y2": 626, "color": "#FF69B4" }
+  ],
+  "2-claude-sonnet-4.5": [
+    { "name": "Player (Green)", "x1": 27, "y1": 29, "x2": 320, "y2": 314, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 338, "y1": 29, "x2": 629, "y2": 314, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 27, "y1": 352, "x2": 462, "y2": 492, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 27, "y1": 529, "x2": 629, "y2": 663, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 480, "y1": 352, "x2": 629, "y2": 492, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 647, "y1": 29, "x2": 967, "y2": 622, "color": "#FF69B4" }
+  ],
+  "2-grok": [
+    { "name": "Player (Green)", "x1": 10, "y1": 10, "x2": 310, "y2": 310, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 330, "y1": 10, "x2": 630, "y2": 310, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 10, "y1": 330, "x2": 630, "y2": 430, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 10, "y1": 450, "x2": 630, "y2": 550, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 650, "y1": 330, "x2": 850, "y2": 430, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 650, "y1": 10, "x2": 990, "y2": 550, "color": "#FF69B4" }
+  ],
+  "3-gemini-2.5-pro": [
+    { "name": "Player (Green)", "x1": 9, "y1": 9, "x2": 304, "y2": 344, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 320, "y1": 9, "x2": 571, "y2": 344, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 9, "y1": 389, "x2": 471, "y2": 501, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 9, "y1": 560, "x2": 571, "y2": 691, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 480, "y1": 389, "x2": 571, "y2": 501, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 589, "y1": 9, "x2": 991, "y2": 691, "color": "#FF69B4" }
+  ],
+  "3-gemini-flash": [
+    { "name": "Player (Green)", "x1": 18, "y1": 18, "x2": 218, "y2": 218, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 247, "y1": 18, "x2": 447, "y2": 218, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 18, "y1": 260, "x2": 432, "y2": 390, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 18, "y1": 450, "x2": 432, "y2": 580, "color": "#0088FF" },
+    { "name": "Collectable (Yellow)", "x1": 461, "y1": 260, "x2": 591, "y2": 390, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 622, "y1": 18, "x2": 982, "y2": 658, "color": "#FF69B4" }
+  ],
+  "4-claude-sonnet-uneven-image": [
+    { "name": "Player (Green)", "x1": 135, "y1": 90, "x2": 380, "y2": 335, "color": "#00FF00" },
+    { "name": "Enemy (Red)", "x1": 395, "y1": 115, "x2": 620, "y2": 340, "color": "#FF0000" },
+    { "name": "Platform 1 (Blue)", "x1": 115, "y1": 345, "x2": 480, "y2": 460, "color": "#0000FF" },
+    { "name": "Platform 2 (Blue)", "x1": 100, "y1": 490, "x2": 620, "y2": 600, "color": "#0000FF" },
+    { "name": "Collectable (Yellow)", "x1": 485, "y1": 345, "x2": 620, "y2": 480, "color": "#FFFF00" },
+    { "name": "Background (Pink)", "x1": 635, "y1": 115, "x2": 875, "y2": 600, "color": "#FF69B4" }
+  ]
+}

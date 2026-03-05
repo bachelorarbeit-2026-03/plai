@@ -1,0 +1,21 @@
+# Godot
+GodotGame/.godot/
+GodotGame/android/
+GodotGame/*.tmp
+
+# WebApplication
+WebApplication/node_modules/
+WebApplication/dist/
+WebApplication/.env
+WebApplication/.env.local
+WebApplication/cert/
+WebApplication/.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# General
+.DS_Store
+*.log
+

@@ -1,0 +1,13 @@
+/* Safari safe area. When the lower tab bar closes, the photo buttons in fullscreen won't work otherwise */
+.pb-safe {
+    padding-bottom: max(2rem, env(safe-area-inset-bottom));
+}
+
+/* Fix for iOS: Prevent hover states from sticking on touch devices */
+/* Only apply hover effects on devices that actually support hover (desktops with mice) */
+@media (hover: none) {
+    * {
+        /* Remove tap highlight on mobile to prevent visual "sticky" states */
+        -webkit-tap-highlight-color: transparent;
+    }
+}
